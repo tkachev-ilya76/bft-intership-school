@@ -15,5 +15,5 @@ public class SchoolClass {
     private Long id;
 
     @Column(nullable = false, unique = true)
-    private String name;  // "9А", "10Б" и т.д.
+    private String name;
 }

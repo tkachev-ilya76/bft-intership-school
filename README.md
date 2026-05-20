@@ -24,8 +24,8 @@
 ### 1. Клонировать репозиторий:
 
 ```bash
-git clone <url>  
-cd school
+git clone https://github.com/tkachev-ilya76/bft-intership-school.git  
+cd bft-intership-school
 ```
 
 ### 2. Запустить PostgreSQL в Docker:

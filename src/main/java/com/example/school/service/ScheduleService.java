@@ -22,15 +22,15 @@ public class ScheduleService {
     private final EntityMapper mapper;
 
     public List<ScheduleEntryDto> getScheduleForClassOnDate(Long classId, LocalDate date) {
-        // 1. Проверяем что класс вообще существует
+
         if (!schoolClassRepository.existsById(classId)) {
             throw new ResourceNotFoundException("Class not found: id=" + classId);
         }
 
-        // 2. Из даты вытаскиваем день недели
+
         DayOfWeek dayOfWeek = date.getDayOfWeek();
 
-        // 3. Дёргаем репозиторий и маппим в DTO
+
         return scheduleEntryRepository
                 .findByClassAndDayOfWeek(classId, dayOfWeek)
                 .stream()
